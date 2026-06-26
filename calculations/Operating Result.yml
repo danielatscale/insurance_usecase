@@ -1,0 +1,7 @@
+unique_name: Operating Result
+object_type: metric_calc
+label: Operating Result
+description: Net earned premium less incurred loss, underwriting expense and commission.
+expression: ([Measures].[Net Earned Premium] - [Measures].[Incurred Loss] - [Measures].[Underwriting Expense]
+  - [Measures].[Net Commission])
+format: $#,##0

@@ -1,0 +1,53 @@
+unique_name: TDIM_DATE
+object_type: dataset
+label: TDIM_DATE
+description: Daily date dimension table; role-played by the fact as snapshot, fiscal and accident month-end.
+connection_id: Global Commercial KPI Connection
+table: TDIM_DATE
+columns:
+- name: DIM_DATE_ID
+  data_type: long
+- name: FULL_DT
+  data_type: date
+- name: DOMESTIC_INTERNATIONAL_CD
+  data_type: string
+- name: DAY_NM
+  data_type: string
+- name: DAY_OF_WEEK_NO
+  data_type: long
+- name: DAY_OF_MONTH_NO
+  data_type: long
+- name: DAY_OF_QUARTER_NO
+  data_type: long
+- name: DAY_OF_YEAR_NO
+  data_type: long
+- name: MONTH_NO
+  data_type: long
+- name: MONTH_NM
+  data_type: string
+- name: MONTH_OF_QUARTER_NO
+  data_type: long
+- name: QUARTER_NO
+  data_type: string
+- name: YEAR_NO
+  data_type: string
+- name: MONTH_YEAR_NO
+  data_type: string
+- name: WEEKDAY_IN
+  data_type: string
+- name: WEEKEND_IN
+  data_type: string
+- name: HOLIDAY_IN
+  data_type: string
+- name: HOLIDAY_NM
+  data_type: string
+- name: CREATE_TS
+  data_type: datetime
+- name: BATCH_ID
+  data_type: long
+- name: YEAR_NUM
+  data_type: long
+  sql: TO_NUMBER(YEAR_NO)
+- name: PRIOR_YEAR_NUM
+  data_type: long
+  sql: TO_NUMBER(YEAR_NO) - 1

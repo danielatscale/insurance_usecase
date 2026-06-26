@@ -1,0 +1,6 @@
+unique_name: Commission Ratio
+object_type: metric_calc
+label: Commission Ratio
+description: Net commission divided by net earned premium.
+expression: ([Measures].[Net Commission] / [Measures].[Net Earned Premium])
+format: percent

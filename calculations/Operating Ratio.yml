@@ -1,0 +1,6 @@
+unique_name: Operating Ratio
+object_type: metric_calc
+label: Operating Ratio
+description: Combined ratio minus investment income ratio.
+expression: ([Measures].[Combined Ratio] - [Measures].[Investment Income Ratio])
+format: percent

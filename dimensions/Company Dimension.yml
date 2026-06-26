@@ -1,0 +1,41 @@
+unique_name: Company Dimension
+object_type: dimension
+label: Company Dimension
+description: 'Writing-entity hierarchy: group -> division -> region entity -> legal entity.'
+type: standard
+hierarchies:
+- unique_name: Company Hierarchy
+  label: Company Hierarchy
+  folder: Company Attributes
+  levels:
+  - unique_name: Company Group
+  - unique_name: Company Division
+  - unique_name: Region Entity
+  - unique_name: Legal Entity
+level_attributes:
+- unique_name: Company Group
+  label: Company Group
+  dataset: TDIM_COMPANY
+  name_column: COMPANY_LEVEL_1_NODE_DS
+  key_columns:
+  - COMPANY_LEVEL_1_NODE_CD
+  description: Top holding node.
+- unique_name: Company Division
+  label: Company Division
+  dataset: TDIM_COMPANY
+  name_column: COMPANY_LEVEL_2_NODE_DS
+  key_columns:
+  - COMPANY_LEVEL_2_NODE_CD
+- unique_name: Region Entity
+  label: Region Entity
+  dataset: TDIM_COMPANY
+  name_column: COMPANY_LEVEL_3_NODE_DS
+  key_columns:
+  - COMPANY_LEVEL_3_NODE_CD
+- unique_name: Legal Entity
+  label: Legal Entity
+  dataset: TDIM_COMPANY
+  name_column: COMPANY_NM
+  key_columns:
+  - DIM_COMPANY_ID
+  is_unique_key: true

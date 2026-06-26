@@ -1,0 +1,55 @@
+unique_name: Policy Coverage Dimension
+object_type: dimension
+label: Policy Coverage Dimension
+description: Coverage rolling up to product, line of business and coverage group.
+type: standard
+hierarchies:
+- unique_name: Coverage Hierarchy
+  label: Coverage Hierarchy
+  folder: Coverage Attributes
+  levels:
+  - unique_name: Coverage Group
+  - unique_name: Coverage Line of Business
+  - unique_name: Product
+  - unique_name: Coverage
+    secondary_attributes:
+    - unique_name: Long Tail Indicator
+      label: Long Tail Indicator
+      dataset: TDIM_POLICY_COVERAGE
+      name_column: LONG_TAIL_IN
+      key_columns:
+      - LONG_TAIL_IN
+      description: Long-tail vs short-tail coverage flag.
+    - unique_name: Coverage Code
+      label: Coverage Code
+      dataset: TDIM_POLICY_COVERAGE
+      name_column: COVERAGE_CD
+      key_columns:
+      - COVERAGE_CD
+      description: Coverage business code.
+level_attributes:
+- unique_name: Coverage Group
+  label: Coverage Group
+  dataset: TDIM_POLICY_COVERAGE
+  name_column: COVERAGE_GROUP_NM
+  key_columns:
+  - COVERAGE_GROUP_CD
+- unique_name: Coverage Line of Business
+  label: Line of Business
+  dataset: TDIM_POLICY_COVERAGE
+  name_column: LINE_OF_BUSINESS_NM
+  key_columns:
+  - LINE_OF_BUSINESS_CD
+- unique_name: Product
+  label: Product
+  dataset: TDIM_POLICY_COVERAGE
+  name_column: PRODUCT_NM
+  key_columns:
+  - PRODUCT_CD
+- unique_name: Coverage
+  label: Coverage
+  dataset: TDIM_POLICY_COVERAGE
+  name_column: COVERAGE_NM
+  key_columns:
+  - DIM_POLICY_COVERAGE_ID
+  is_unique_key: true

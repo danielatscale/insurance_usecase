@@ -1,0 +1,141 @@
+unique_name: global_commercial_kpi
+object_type: model
+label: Global Commercial KPI
+description: 'Global Commercial insurance KPI model: one monthly-snapshot fact, eight conformed dimensions,
+  role-played dates and governed ratio metrics.'
+visible: true
+relationships:
+- unique_name: TFACT_KPI_Date_Dimension_Snapshot
+  from:
+    dataset: TFACT_KPI
+    join_columns:
+    - DIM_SNAPSHOT_DATE_ID
+  to:
+    dimension: Date Dimension
+    level: Day
+  role_play: Snapshot {0}
+- unique_name: TFACT_KPI_Date_Dimension_Fiscal
+  from:
+    dataset: TFACT_KPI
+    join_columns:
+    - DIM_FISCAL_MONTH_END_DATE_ID
+  to:
+    dimension: Date Dimension
+    level: Day
+  role_play: Fiscal {0}
+- unique_name: TFACT_KPI_Date_Dimension_Accident
+  from:
+    dataset: TFACT_KPI
+    join_columns:
+    - DIM_ACCIDENT_MONTH_END_DATE_ID
+  to:
+    dimension: Date Dimension
+    level: Day
+  role_play: Accident {0}
+- unique_name: TFACT_KPI_Policy_Coverage
+  from:
+    dataset: TFACT_KPI
+    join_columns:
+    - DIM_POLICY_COVERAGE_ID
+  to:
+    dimension: Policy Coverage Dimension
+    level: Coverage
+- unique_name: TFACT_KPI_Business_Unit
+  from:
+    dataset: TFACT_KPI
+    join_columns:
+    - DIM_BUSINESS_UNIT_ID
+  to:
+    dimension: Business Unit Dimension
+    level: Line of Business
+- unique_name: TFACT_KPI_Location
+  from:
+    dataset: TFACT_KPI
+    join_columns:
+    - DIM_LOCATION_ID
+  to:
+    dimension: Location Dimension
+    level: City
+- unique_name: TFACT_KPI_Company
+  from:
+    dataset: TFACT_KPI
+    join_columns:
+    - DIM_COMPANY_ID
+  to:
+    dimension: Company Dimension
+    level: Legal Entity
+- unique_name: TFACT_KPI_Client
+  from:
+    dataset: TFACT_KPI
+    join_columns:
+    - DIM_CLIENT_ID
+  to:
+    dimension: Client Dimension
+    level: Client
+- unique_name: TFACT_KPI_Policy
+  from:
+    dataset: TFACT_KPI
+    join_columns:
+    - DIM_POLICY_ID
+  to:
+    dimension: Policy Dimension
+    level: Policy
+- unique_name: TFACT_KPI_Claim
+  from:
+    dataset: TFACT_KPI
+    join_columns:
+    - DIM_CLAIM_ID
+  to:
+    dimension: Claim Dimension
+    level: Claim
+metrics:
+- unique_name: Gross Written Premium
+  folder: Premium Metrics
+- unique_name: Net Written Premium
+  folder: Premium Metrics
+- unique_name: Net Earned Premium
+  folder: Premium Metrics
+- unique_name: Net Commission
+  folder: Result Metrics
+- unique_name: Underwriting Expense
+  folder: Result Metrics
+- unique_name: Investment Income
+  folder: Result Metrics
+- unique_name: Other Financial Revenue
+  folder: Result Metrics
+- unique_name: Tax and Other Expense
+  folder: Result Metrics
+- unique_name: Policy Count
+  folder: Premium Metrics
+- unique_name: Claim Count
+  folder: Loss Metrics
+- unique_name: Incurred Loss
+  folder: Loss Metrics
+- unique_name: Paid Loss
+  folder: Loss Metrics
+- unique_name: Outstanding Reserve
+  folder: Loss Metrics
+- unique_name: Claim Expense
+  folder: Loss Metrics
+- unique_name: Loss Ratio
+  folder: Ratio Metrics
+- unique_name: Expense Ratio
+  folder: Ratio Metrics
+- unique_name: Commission Ratio
+  folder: Ratio Metrics
+- unique_name: Investment Income Ratio
+  folder: Ratio Metrics
+- unique_name: Paid to Incurred Ratio
+  folder: Ratio Metrics
+- unique_name: Combined Ratio
+  folder: Ratio Metrics
+- unique_name: Operating Ratio
+  folder: Ratio Metrics
+- unique_name: Operating Result
+  folder: Result Metrics
+- unique_name: Net Result
+  folder: Result Metrics
+- unique_name: Gross Written Premium Prior Year
+  folder: Premium Metrics
+- unique_name: Premium Growth Rate
+  folder: Premium Metrics

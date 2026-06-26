@@ -1,0 +1,9 @@
+unique_name: Investment Income
+object_type: metric
+label: Investment Income
+description: Investment income attributed to the book.
+calculation_method: sum
+dataset: TFACT_KPI
+column: INVESTMENT_INCOME_AMT
+unrelated_dimensions_handling: repeat
+format: $#,##0

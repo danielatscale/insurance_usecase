@@ -1,0 +1,6 @@
+unique_name: Paid to Incurred Ratio
+object_type: metric_calc
+label: Paid to Incurred Ratio
+description: Paid loss divided by incurred loss; reserve-adequacy signal.
+expression: ([Measures].[Paid Loss] / [Measures].[Incurred Loss])
+format: percent

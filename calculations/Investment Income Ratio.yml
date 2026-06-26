@@ -1,0 +1,6 @@
+unique_name: Investment Income Ratio
+object_type: metric_calc
+label: Investment Income Ratio
+description: Investment income divided by net earned premium.
+expression: ([Measures].[Investment Income] / [Measures].[Net Earned Premium])
+format: percent

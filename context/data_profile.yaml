@@ -1,0 +1,288 @@
+# data_profile.yaml — aig_commercial_kpi
+# Follows the Tabular Data Profile spec. Generated at seed=42.
+
+profile_version: "1.0"
+use_case_slug: aig_commercial_kpi
+generated_at: 2026-06-23
+window:
+  type: monthly_snapshot
+  first_snapshot: 2023-07-31
+  current_month: 2026-06-30
+
+tables:
+
+  TDIM_DATE:
+    row_count: 2557
+    primary_key: [DIM_DATE_ID]
+    foreign_keys: []
+    columns:
+      - {name: DIM_DATE_ID,               likely_role: primary_key}
+      - {name: FULL_DT,                   likely_role: date}
+      - {name: DOMESTIC_INTERNATIONAL_CD, likely_role: low_cardinality_attribute}
+      - {name: DAY_NM,                    likely_role: low_cardinality_attribute}
+      - {name: DAY_OF_WEEK_NO,            likely_role: low_cardinality_attribute}
+      - {name: DAY_OF_MONTH_NO,           likely_role: low_cardinality_attribute}
+      - {name: DAY_OF_QUARTER_NO,         likely_role: high_cardinality_attribute}
+      - {name: DAY_OF_YEAR_NO,            likely_role: high_cardinality_attribute}
+      - {name: MONTH_NO,                  likely_role: low_cardinality_attribute}
+      - {name: MONTH_NM,                  likely_role: low_cardinality_attribute}
+      - {name: MONTH_OF_QUARTER_NO,       likely_role: low_cardinality_attribute}
+      - {name: QUARTER_NO,                likely_role: low_cardinality_attribute}
+      - {name: YEAR_NO,                   likely_role: low_cardinality_attribute}
+      - {name: MONTH_YEAR_NO,             likely_role: high_cardinality_attribute}
+      - {name: WEEKDAY_IN,                likely_role: flag}
+      - {name: WEEKEND_IN,                likely_role: flag}
+      - {name: HOLIDAY_IN,                likely_role: flag}
+      - {name: HOLIDAY_NM,                likely_role: low_cardinality_attribute}
+      - {name: CREATE_TS,                 likely_role: date}
+      - {name: BATCH_ID,                  likely_role: technical_attribute}
+
+  TDIM_POLICY_COVERAGE:
+    row_count: 11
+    primary_key: [DIM_POLICY_COVERAGE_ID]
+    foreign_keys: []
+    columns:
+      - {name: DIM_POLICY_COVERAGE_ID,  likely_role: primary_key}
+      - {name: DIM_POLICY_COVERAGE_KEY, likely_role: business_key}
+      - {name: COVERAGE_CD,             likely_role: low_cardinality_attribute}
+      - {name: COVERAGE_NM,             likely_role: low_cardinality_attribute}
+      - {name: LINE_OF_BUSINESS_CD,     likely_role: low_cardinality_attribute}
+      - {name: LINE_OF_BUSINESS_NM,     likely_role: low_cardinality_attribute}
+      - {name: COVERAGE_GROUP_CD,       likely_role: low_cardinality_attribute}
+      - {name: COVERAGE_GROUP_NM,       likely_role: low_cardinality_attribute}
+      - {name: PRODUCT_CD,              likely_role: low_cardinality_attribute}
+      - {name: PRODUCT_NM,              likely_role: low_cardinality_attribute}
+      - {name: LONG_TAIL_IN,            likely_role: flag}
+
+  TDIM_BUSINESS_UNIT:
+    row_count: 8
+    primary_key: [DIM_BUSINESS_UNIT_ID]
+    foreign_keys: []
+    columns:
+      - {name: DIM_BUSINESS_UNIT_ID,           likely_role: primary_key}
+      - {name: GDW_RDM_BUSINESS_UNIT_CD,       likely_role: low_cardinality_attribute}
+      - {name: DIM_BUSINESS_UNIT_KEY,          likely_role: business_key}
+      - {name: DIM_BUSINESS_UNIT_EFF_DT,       likely_role: date}
+      - {name: BUSINESS_UNIT_LEVEL_1_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_1_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_2_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_2_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_3_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_3_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_4_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_4_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_5_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_5_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_6_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_6_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_7_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_7_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_8_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_8_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_9_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_9_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_10_NODE_CD, likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_10_NODE_DS, likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_11_NODE_CD, likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_11_NODE_DS, likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_12_NODE_CD, likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_LEVEL_12_NODE_DS, likely_role: low_cardinality_attribute}
+      - {name: BUSINESS_UNIT_DS,               likely_role: low_cardinality_attribute}
+      - {name: CREATE_TS,                      likely_role: date}
+      - {name: BATCH_ID,                       likely_role: technical_attribute}
+
+  TDIM_COMPANY:
+    row_count: 6
+    primary_key: [DIM_COMPANY_ID]
+    foreign_keys: []
+    columns:
+      - {name: DIM_COMPANY_ID,           likely_role: primary_key}
+      - {name: COMPANY,                  likely_role: low_cardinality_attribute}
+      - {name: DIM_COMPANY_KEY,          likely_role: business_key}
+      - {name: DIM_COMPANY_EFF_DT,       likely_role: date}
+      - {name: COMPANY_NM,               likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_1_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_1_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_2_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_2_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_3_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_3_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_4_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_4_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_5_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_5_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_6_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_6_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_7_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_7_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_8_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_8_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_9_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_9_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_10_NODE_CD, likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_10_NODE_DS, likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_11_NODE_CD, likely_role: low_cardinality_attribute}
+      - {name: COMPANY_LEVEL_11_NODE_DS, likely_role: low_cardinality_attribute}
+      - {name: CREATE_TS,                likely_role: date}
+      - {name: BATCH_ID,                 likely_role: technical_attribute}
+
+  TDIM_LOCATION:
+    row_count: 16
+    primary_key: [DIM_LOCATION_ID]
+    foreign_keys: []
+    columns:
+      - {name: DIM_LOCATION_ID,           likely_role: primary_key}
+      - {name: LOCATION_CD,               likely_role: low_cardinality_attribute}
+      - {name: DIM_LOCATION_KEY,          likely_role: business_key}
+      - {name: DIM_LOCATION_EFF_DT,       likely_role: date}
+      - {name: LOCATION_DS,               likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_1_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_1_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_2_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_2_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_3_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_3_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_4_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_4_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_5_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_5_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_6_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_6_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_7_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_7_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_8_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_8_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_9_NODE_CD,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_9_NODE_DS,  likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_10_NODE_CD, likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_10_NODE_DS, likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_11_NODE_CD, likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_11_NODE_DS, likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_12_NODE_CD, likely_role: low_cardinality_attribute}
+      - {name: LOCATION_LEVEL_12_NODE_DS, likely_role: low_cardinality_attribute}
+      - {name: CREATE_TS,                 likely_role: date}
+      - {name: BATCH_ID,                  likely_role: technical_attribute}
+
+  TDIM_CLIENT:
+    row_count: 800
+    primary_key: [DIM_CLIENT_ID]
+    foreign_keys: []
+    columns:
+      - {name: DIM_CLIENT_ID,         likely_role: primary_key}
+      - {name: DIM_CLIENT_KEY,        likely_role: business_key}
+      - {name: DIM_CLIENT_EFF_TS,     likely_role: date}
+      - {name: DOMICILE_COUNTRY_NM,   likely_role: low_cardinality_attribute}
+      - {name: COMPANY_NM,            likely_role: high_cardinality_attribute}
+      - {name: DOMICILE_COUNTRY_CD,   likely_role: low_cardinality_attribute}
+      - {name: MULTINATIONAL_IN,      likely_role: flag}
+      - {name: MARKET_SEGMENT_CD,     likely_role: low_cardinality_attribute}
+      - {name: MARKET_SEGMENT_NM,     likely_role: low_cardinality_attribute}
+      - {name: MARKET_SUB_SEGMENT_CD, likely_role: low_cardinality_attribute}
+      - {name: MARKET_SUB_SEGMENT_NM, likely_role: low_cardinality_attribute}
+      - {name: COUNTRY_CD,            likely_role: low_cardinality_attribute}
+      - {name: COUNTRY_NM,            likely_role: low_cardinality_attribute}
+      - {name: REGION_CD,             likely_role: low_cardinality_attribute}
+      - {name: REGION_NM,             likely_role: low_cardinality_attribute}
+      - {name: SUB_REGION_CD,         likely_role: low_cardinality_attribute}
+      - {name: SUB_REGION_NM,         likely_role: low_cardinality_attribute}
+
+  TDIM_POLICY:
+    row_count: 5000
+    primary_key: [DIM_POLICY_ID]
+    foreign_keys: []
+    columns:
+      - {name: DIM_POLICY_ID,        likely_role: primary_key}
+      - {name: AGREEMENT_ID,         likely_role: identifier}
+      - {name: DIM_POLICY_KEY,       likely_role: business_key}
+      - {name: DIM_POLICY_EFF_DT,    likely_role: date}
+      - {name: ORIGINAL_POLICY_NO,   likely_role: high_cardinality_attribute}
+      - {name: POLICY_EFFECTIVE_DT,  likely_role: date}
+      - {name: POLICY_EXPIRATION_DT, likely_role: date}
+      - {name: COMPANY_CD,           likely_role: low_cardinality_attribute}
+      - {name: COMPANY_NM,           likely_role: low_cardinality_attribute}
+      - {name: COUNTRY_CD,           likely_role: low_cardinality_attribute}
+      - {name: COUNTRY_NM,           likely_role: low_cardinality_attribute}
+      - {name: SOURCE_SYSTEM_CD,     likely_role: low_cardinality_attribute}
+      - {name: SYSTEM_ID,            likely_role: foreign_key}
+      - {name: MARKET_SEGMENT_CD,    likely_role: low_cardinality_attribute}
+      - {name: COMMISION_RATIO,      likely_role: numeric_attribute}
+      - {name: POLICY_TYPE_CD,       likely_role: low_cardinality_attribute}
+      - {name: INSURED_NM,           likely_role: high_cardinality_attribute}
+      - {name: POLICY_LIMIT,         likely_role: numeric_attribute}
+      - {name: POLICY_DEDUCTIBLE,    likely_role: numeric_attribute}
+      - {name: CREATE_TS,            likely_role: date}
+      - {name: BATCH_ID,             likely_role: technical_attribute}
+
+  TDIM_CLAIM:
+    row_count: 9110
+    primary_key: [DIM_CLAIM_ID]
+    foreign_keys: []
+    columns:
+      - {name: DIM_CLAIM_ID,      likely_role: primary_key}
+      - {name: CLAIM_ID,          likely_role: identifier}
+      - {name: DIM_CLAIM_KEY,     likely_role: business_key}
+      - {name: DIM_CLAIM_EFF_DT,  likely_role: date}
+      - {name: CATASTROPHE_CD,    likely_role: low_cardinality_attribute}
+      - {name: CATASTROPHE_NM,    likely_role: low_cardinality_attribute}
+      - {name: CLAIM_NO,          likely_role: high_cardinality_attribute}
+      - {name: LOSS_DT,           likely_role: date}
+      - {name: LOSS_RECEIVED_DT,  likely_role: date}
+      - {name: LOSS_REPORT_DT,    likely_role: date}
+      - {name: TYPE_OF_LOSS,      likely_role: low_cardinality_attribute}
+      - {name: ACCIDENT_YEAR_NO,  likely_role: low_cardinality_attribute}
+      - {name: CREATE_TS,         likely_role: date}
+      - {name: BATCH_ID,          likely_role: technical_attribute}
+      - {name: ISSUING_BRANCH_CD, likely_role: low_cardinality_attribute}
+      - {name: SYSTEM_ID,         likely_role: foreign_key}
+      - {name: CLAIMANT_NM,       likely_role: high_cardinality_attribute}
+      - {name: CLAIM_DS,          likely_role: low_cardinality_attribute}
+
+  TFACT_KPI:
+    row_count: 219520
+    primary_key: [FACT_GCR_MACHINE_KPI_ID]
+    foreign_keys:
+      - {column: DIM_SNAPSHOT_DATE_ID, references: "TDIM_DATE.DIM_DATE_ID"}
+      - {column: DIM_FISCAL_MONTH_END_DATE_ID, references: "TDIM_DATE.DIM_DATE_ID"}
+      - {column: DIM_ACCIDENT_MONTH_END_DATE_ID, references: "TDIM_DATE.DIM_DATE_ID"}
+      - {column: DIM_POLICY_ID, references: "TDIM_POLICY.DIM_POLICY_ID"}
+      - {column: DIM_CLAIM_ID, references: "TDIM_CLAIM.DIM_CLAIM_ID"}
+      - {column: DIM_LOCATION_ID, references: "TDIM_LOCATION.DIM_LOCATION_ID"}
+      - {column: DIM_COMPANY_ID, references: "TDIM_COMPANY.DIM_COMPANY_ID"}
+      - {column: DIM_BUSINESS_UNIT_ID, references: "TDIM_BUSINESS_UNIT.DIM_BUSINESS_UNIT_ID"}
+      - {column: DIM_CLIENT_ID, references: "TDIM_CLIENT.DIM_CLIENT_ID"}
+      - {column: DIM_POLICY_COVERAGE_ID, references: "TDIM_POLICY_COVERAGE.DIM_POLICY_COVERAGE_ID"}
+    columns:
+      - {name: FACT_GCR_MACHINE_KPI_ID,        likely_role: primary_key}
+      - {name: DIM_SNAPSHOT_DATE_ID,           likely_role: foreign_key}
+      - {name: DIM_FISCAL_MONTH_END_DATE_ID,   likely_role: foreign_key}
+      - {name: DIM_ACCIDENT_MONTH_END_DATE_ID, likely_role: foreign_key}
+      - {name: DIM_POLICY_ID,                  likely_role: foreign_key}
+      - {name: DIM_POLICY_KEY,                 likely_role: business_key}
+      - {name: DIM_CLAIM_ID,                   likely_role: foreign_key}
+      - {name: DIM_CLAIM_KEY,                  likely_role: business_key}
+      - {name: DIM_LOCATION_ID,                likely_role: foreign_key}
+      - {name: DIM_LOCATION_KEY,               likely_role: business_key}
+      - {name: DIM_COMPANY_ID,                 likely_role: foreign_key}
+      - {name: DIM_COMPANY_KEY,                likely_role: business_key}
+      - {name: DIM_BUSINESS_UNIT_ID,           likely_role: foreign_key}
+      - {name: DIM_BUSINESS_UNIT_KEY,          likely_role: business_key}
+      - {name: DIM_CLIENT_ID,                  likely_role: foreign_key}
+      - {name: DIM_CLIENT_KEY,                 likely_role: business_key}
+      - {name: DIM_POLICY_COVERAGE_ID,         likely_role: foreign_key}
+      - {name: DIM_POLICY_COVERAGE_KEY,        likely_role: business_key}
+      - {name: GROSS_WRITTEN_PREMIUM_AMT,      likely_role: additive_measure}
+      - {name: NET_WRITTEN_PREMIUM_AMT,        likely_role: additive_measure}
+      - {name: NET_EARNED_PREMIUM_AMT,         likely_role: additive_measure}
+      - {name: INCURRED_LOSS_AMT,              likely_role: semi_additive_measure}
+      - {name: PAID_LOSS_AMT,                  likely_role: semi_additive_measure}
+      - {name: OUTSTANDING_RESERVE_AMT,        likely_role: semi_additive_measure}
+      - {name: CLAIM_EXPENSE_AMT,              likely_role: semi_additive_measure}
+      - {name: NET_COMMISSION_AMT,             likely_role: additive_measure}
+      - {name: UNDERWRITING_EXPENSE_AMT,       likely_role: additive_measure}
+      - {name: INVESTMENT_INCOME_AMT,          likely_role: additive_measure}
+      - {name: OTHER_FINANCIAL_REVENUE_AMT,    likely_role: additive_measure}
+      - {name: TAX_AND_OTHER_EXPENSE_AMT,      likely_role: additive_measure}
+      - {name: POLICY_COUNT,                   likely_role: additive_measure}
+      - {name: CLAIM_COUNT,                    likely_role: additive_measure}
+      - {name: CREATE_TS,                      likely_role: date}
+      - {name: BATCH_ID,                       likely_role: technical_attribute}

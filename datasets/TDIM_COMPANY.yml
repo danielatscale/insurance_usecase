@@ -1,0 +1,65 @@
+unique_name: TDIM_COMPANY
+object_type: dataset
+label: TDIM_COMPANY
+description: Legal-entity / company hierarchy of the writing entities.
+connection_id: Global Commercial KPI Connection
+table: TDIM_COMPANY
+columns:
+- name: DIM_COMPANY_ID
+  data_type: long
+- name: COMPANY
+  data_type: string
+- name: DIM_COMPANY_KEY
+  data_type: string
+- name: DIM_COMPANY_EFF_DT
+  data_type: date
+- name: COMPANY_NM
+  data_type: string
+- name: COMPANY_LEVEL_1_NODE_CD
+  data_type: string
+- name: COMPANY_LEVEL_1_NODE_DS
+  data_type: string
+- name: COMPANY_LEVEL_2_NODE_CD
+  data_type: string
+- name: COMPANY_LEVEL_2_NODE_DS
+  data_type: string
+- name: COMPANY_LEVEL_3_NODE_CD
+  data_type: string
+- name: COMPANY_LEVEL_3_NODE_DS
+  data_type: string
+- name: COMPANY_LEVEL_4_NODE_CD
+  data_type: string
+- name: COMPANY_LEVEL_4_NODE_DS
+  data_type: string
+- name: COMPANY_LEVEL_5_NODE_CD
+  data_type: string
+- name: COMPANY_LEVEL_5_NODE_DS
+  data_type: string
+- name: COMPANY_LEVEL_6_NODE_CD
+  data_type: string
+- name: COMPANY_LEVEL_6_NODE_DS
+  data_type: string
+- name: COMPANY_LEVEL_7_NODE_CD
+  data_type: string
+- name: COMPANY_LEVEL_7_NODE_DS
+  data_type: string
+- name: COMPANY_LEVEL_8_NODE_CD
+  data_type: string
+- name: COMPANY_LEVEL_8_NODE_DS
+  data_type: string
+- name: COMPANY_LEVEL_9_NODE_CD
+  data_type: string
+- name: COMPANY_LEVEL_9_NODE_DS
+  data_type: string
+- name: COMPANY_LEVEL_10_NODE_CD
+  data_type: string
+- name: COMPANY_LEVEL_10_NODE_DS
+  data_type: string
+- name: COMPANY_LEVEL_11_NODE_CD
+  data_type: string
+- name: COMPANY_LEVEL_11_NODE_DS
+  data_type: string
+- name: CREATE_TS
+  data_type: datetime
+- name: BATCH_ID
+  data_type: long

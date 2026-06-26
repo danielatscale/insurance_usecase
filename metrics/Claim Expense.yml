@@ -1,0 +1,13 @@
+unique_name: Claim Expense
+object_type: metric
+label: Claim Expense
+description: Cumulative claim handling expense; read as of the snapshot date.
+calculation_method: sum
+dataset: TFACT_KPI
+column: CLAIM_EXPENSE_AMT
+unrelated_dimensions_handling: repeat
+format: $#,##0
+semi_additive:
+  position: last
+  relationships:
+  - TFACT_KPI_Date_Dimension_Snapshot

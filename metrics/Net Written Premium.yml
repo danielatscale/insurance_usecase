@@ -1,0 +1,9 @@
+unique_name: Net Written Premium
+object_type: metric
+label: Net Written Premium
+description: Net (of reinsurance cession) written premium.
+calculation_method: sum
+dataset: TFACT_KPI
+column: NET_WRITTEN_PREMIUM_AMT
+unrelated_dimensions_handling: repeat
+format: $#,##0

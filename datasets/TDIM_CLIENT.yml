@@ -1,0 +1,41 @@
+unique_name: TDIM_CLIENT
+object_type: dataset
+label: TDIM_CLIENT
+description: Insured client master with market segment, sub-segment, domicile and region.
+connection_id: Global Commercial KPI Connection
+table: TDIM_CLIENT
+columns:
+- name: DIM_CLIENT_ID
+  data_type: long
+- name: DIM_CLIENT_KEY
+  data_type: string
+- name: DIM_CLIENT_EFF_TS
+  data_type: datetime
+- name: DOMICILE_COUNTRY_NM
+  data_type: string
+- name: COMPANY_NM
+  data_type: string
+- name: DOMICILE_COUNTRY_CD
+  data_type: string
+- name: MULTINATIONAL_IN
+  data_type: string
+- name: MARKET_SEGMENT_CD
+  data_type: string
+- name: MARKET_SEGMENT_NM
+  data_type: string
+- name: MARKET_SUB_SEGMENT_CD
+  data_type: string
+- name: MARKET_SUB_SEGMENT_NM
+  data_type: string
+- name: COUNTRY_CD
+  data_type: string
+- name: COUNTRY_NM
+  data_type: string
+- name: REGION_CD
+  data_type: string
+- name: REGION_NM
+  data_type: string
+- name: SUB_REGION_CD
+  data_type: string
+- name: SUB_REGION_NM
+  data_type: string

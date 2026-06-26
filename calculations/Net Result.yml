@@ -1,0 +1,7 @@
+unique_name: Net Result
+object_type: metric_calc
+label: Net Result
+description: Operating result plus investment income and other financial revenue, less tax and other expense.
+expression: ([Measures].[Operating Result] + [Measures].[Investment Income] + [Measures].[Other Financial
+  Revenue] - [Measures].[Tax and Other Expense])
+format: $#,##0

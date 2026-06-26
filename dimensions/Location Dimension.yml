@@ -1,0 +1,40 @@
+unique_name: Location Dimension
+object_type: dimension
+label: Location Dimension
+description: 'Risk-location hierarchy: region -> sub-region -> country -> city.'
+type: standard
+hierarchies:
+- unique_name: Location Hierarchy
+  label: Location Hierarchy
+  folder: Location Attributes
+  levels:
+  - unique_name: Region
+  - unique_name: Sub Region
+  - unique_name: Country
+  - unique_name: City
+level_attributes:
+- unique_name: Region
+  label: Region
+  dataset: TDIM_LOCATION
+  name_column: LOCATION_LEVEL_2_NODE_DS
+  key_columns:
+  - LOCATION_LEVEL_2_NODE_CD
+- unique_name: Sub Region
+  label: Sub-Region
+  dataset: TDIM_LOCATION
+  name_column: LOCATION_LEVEL_3_NODE_DS
+  key_columns:
+  - LOCATION_LEVEL_3_NODE_CD
+- unique_name: Country
+  label: Country
+  dataset: TDIM_LOCATION
+  name_column: LOCATION_LEVEL_4_NODE_DS
+  key_columns:
+  - LOCATION_LEVEL_4_NODE_CD
+- unique_name: City
+  label: City
+  dataset: TDIM_LOCATION
+  name_column: LOCATION_LEVEL_5_NODE_DS
+  key_columns:
+  - DIM_LOCATION_ID
+  is_unique_key: true

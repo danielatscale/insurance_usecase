@@ -1,0 +1,9 @@
+unique_name: Underwriting Expense
+object_type: metric
+label: Underwriting Expense
+description: Underwriting / acquisition expense.
+calculation_method: sum
+dataset: TFACT_KPI
+column: UNDERWRITING_EXPENSE_AMT
+unrelated_dimensions_handling: repeat
+format: $#,##0

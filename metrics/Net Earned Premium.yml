@@ -1,0 +1,9 @@
+unique_name: Net Earned Premium
+object_type: metric
+label: Net Earned Premium
+description: Net earned premium accrued over the policy term.
+calculation_method: sum
+dataset: TFACT_KPI
+column: NET_EARNED_PREMIUM_AMT
+unrelated_dimensions_handling: repeat
+format: $#,##0

@@ -1,0 +1,69 @@
+unique_name: TDIM_LOCATION
+object_type: dataset
+label: TDIM_LOCATION
+description: Risk-location hierarchy (region -> sub-region -> country -> city).
+connection_id: Global Commercial KPI Connection
+table: TDIM_LOCATION
+columns:
+- name: DIM_LOCATION_ID
+  data_type: long
+- name: LOCATION_CD
+  data_type: string
+- name: DIM_LOCATION_KEY
+  data_type: string
+- name: DIM_LOCATION_EFF_DT
+  data_type: date
+- name: LOCATION_DS
+  data_type: string
+- name: LOCATION_LEVEL_1_NODE_CD
+  data_type: string
+- name: LOCATION_LEVEL_1_NODE_DS
+  data_type: string
+- name: LOCATION_LEVEL_2_NODE_CD
+  data_type: string
+- name: LOCATION_LEVEL_2_NODE_DS
+  data_type: string
+- name: LOCATION_LEVEL_3_NODE_CD
+  data_type: string
+- name: LOCATION_LEVEL_3_NODE_DS
+  data_type: string
+- name: LOCATION_LEVEL_4_NODE_CD
+  data_type: string
+- name: LOCATION_LEVEL_4_NODE_DS
+  data_type: string
+- name: LOCATION_LEVEL_5_NODE_CD
+  data_type: string
+- name: LOCATION_LEVEL_5_NODE_DS
+  data_type: string
+- name: LOCATION_LEVEL_6_NODE_CD
+  data_type: string
+- name: LOCATION_LEVEL_6_NODE_DS
+  data_type: string
+- name: LOCATION_LEVEL_7_NODE_CD
+  data_type: string
+- name: LOCATION_LEVEL_7_NODE_DS
+  data_type: string
+- name: LOCATION_LEVEL_8_NODE_CD
+  data_type: string
+- name: LOCATION_LEVEL_8_NODE_DS
+  data_type: string
+- name: LOCATION_LEVEL_9_NODE_CD
+  data_type: string
+- name: LOCATION_LEVEL_9_NODE_DS
+  data_type: string
+- name: LOCATION_LEVEL_10_NODE_CD
+  data_type: string
+- name: LOCATION_LEVEL_10_NODE_DS
+  data_type: string
+- name: LOCATION_LEVEL_11_NODE_CD
+  data_type: string
+- name: LOCATION_LEVEL_11_NODE_DS
+  data_type: string
+- name: LOCATION_LEVEL_12_NODE_CD
+  data_type: string
+- name: LOCATION_LEVEL_12_NODE_DS
+  data_type: string
+- name: CREATE_TS
+  data_type: datetime
+- name: BATCH_ID
+  data_type: long

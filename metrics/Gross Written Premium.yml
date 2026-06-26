@@ -1,0 +1,9 @@
+unique_name: Gross Written Premium
+object_type: metric
+label: Gross Written Premium
+description: Gross written premium booked at inception.
+calculation_method: sum
+dataset: TFACT_KPI
+column: GROSS_WRITTEN_PREMIUM_AMT
+unrelated_dimensions_handling: repeat
+format: $#,##0

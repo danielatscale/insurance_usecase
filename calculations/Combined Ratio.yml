@@ -1,0 +1,6 @@
+unique_name: Combined Ratio
+object_type: metric_calc
+label: Combined Ratio
+description: Loss ratio plus expense ratio; below 100% indicates an underwriting profit.
+expression: ([Measures].[Loss Ratio] + [Measures].[Expense Ratio])
+format: percent

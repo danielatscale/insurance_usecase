@@ -1,0 +1,13 @@
+unique_name: Incurred Loss
+object_type: metric
+label: Incurred Loss
+description: Cumulative incurred loss balance; read as of the snapshot date.
+calculation_method: sum
+dataset: TFACT_KPI
+column: INCURRED_LOSS_AMT
+unrelated_dimensions_handling: repeat
+format: $#,##0
+semi_additive:
+  position: last
+  relationships:
+  - TFACT_KPI_Date_Dimension_Snapshot

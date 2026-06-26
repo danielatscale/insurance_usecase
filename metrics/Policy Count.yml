@@ -1,0 +1,9 @@
+unique_name: Policy Count
+object_type: metric
+label: Policy Count
+description: Count of policies on the fact row.
+calculation_method: sum
+dataset: TFACT_KPI
+column: POLICY_COUNT
+unrelated_dimensions_handling: repeat
+format: '#,##0'

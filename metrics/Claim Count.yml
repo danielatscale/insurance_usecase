@@ -1,0 +1,9 @@
+unique_name: Claim Count
+object_type: metric
+label: Claim Count
+description: Count of claims on the fact row.
+calculation_method: sum
+dataset: TFACT_KPI
+column: CLAIM_COUNT
+unrelated_dimensions_handling: repeat
+format: '#,##0'

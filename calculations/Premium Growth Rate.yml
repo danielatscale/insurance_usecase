@@ -1,0 +1,9 @@
+unique_name: Premium Growth Rate
+object_type: metric_calc
+label: Premium Growth Rate
+description: Year-over-year percent change in gross written premium (fiscal date role).
+expression: 'CASE WHEN ISEMPTY([Measures].[Gross Written Premium Prior Year]) THEN NULL
+
+  ELSE (([Fiscal Date Dimension].[Fiscal Date Hierarchy].CurrentMember, [Measures].[Gross Written Premium])
+  - [Measures].[Gross Written Premium Prior Year]) / [Measures].[Gross Written Premium Prior Year] END'
+format: percent

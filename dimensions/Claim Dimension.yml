@@ -1,0 +1,48 @@
+unique_name: Claim Dimension
+object_type: dimension
+label: Claim Dimension
+description: Claim master with accident year, type of loss and catastrophe attributes.
+type: standard
+hierarchies:
+- unique_name: Claim Hierarchy
+  label: Claim Hierarchy
+  folder: Claim Attributes
+  levels:
+  - unique_name: Accident Year
+  - unique_name: Claim
+    secondary_attributes:
+    - unique_name: Type of Loss
+      label: Type of Loss
+      dataset: TDIM_CLAIM
+      name_column: TYPE_OF_LOSS
+      key_columns:
+      - TYPE_OF_LOSS
+      description: Peril / type of loss.
+    - unique_name: Catastrophe
+      label: Catastrophe
+      dataset: TDIM_CLAIM
+      name_column: CATASTROPHE_NM
+      key_columns:
+      - CATASTROPHE_CD
+      description: Catastrophe event (name keyed by code).
+    - unique_name: Claimant Name
+      label: Claimant Name
+      dataset: TDIM_CLAIM
+      name_column: CLAIMANT_NM
+      key_columns:
+      - CLAIMANT_NM
+      description: Claimant organisation name.
+level_attributes:
+- unique_name: Accident Year
+  label: Accident Year
+  dataset: TDIM_CLAIM
+  name_column: ACCIDENT_YEAR_NO
+  key_columns:
+  - ACCIDENT_YEAR_NO
+- unique_name: Claim
+  label: Claim
+  dataset: TDIM_CLAIM
+  name_column: CLAIM_NO
+  key_columns:
+  - DIM_CLAIM_ID
+  is_unique_key: true

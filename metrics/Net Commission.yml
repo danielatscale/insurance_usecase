@@ -1,0 +1,9 @@
+unique_name: Net Commission
+object_type: metric
+label: Net Commission
+description: Net commission expense.
+calculation_method: sum
+dataset: TFACT_KPI
+column: NET_COMMISSION_AMT
+unrelated_dimensions_handling: repeat
+format: $#,##0

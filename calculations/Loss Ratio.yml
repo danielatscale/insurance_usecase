@@ -1,0 +1,6 @@
+unique_name: Loss Ratio
+object_type: metric_calc
+label: Loss Ratio
+description: Incurred loss divided by net earned premium.
+expression: ([Measures].[Incurred Loss] / [Measures].[Net Earned Premium])
+format: percent

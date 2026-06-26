@@ -1,0 +1,33 @@
+unique_name: Business Unit Dimension
+object_type: dimension
+label: Business Unit Dimension
+description: 'Business unit hierarchy: Global Commercial -> LOB group -> line of business.'
+type: standard
+hierarchies:
+- unique_name: Business Unit Hierarchy
+  label: Business Unit Hierarchy
+  folder: Business Unit Attributes
+  levels:
+  - unique_name: Global Commercial
+  - unique_name: LOB Group
+  - unique_name: Line of Business
+level_attributes:
+- unique_name: Global Commercial
+  label: Global Commercial
+  dataset: TDIM_BUSINESS_UNIT
+  name_column: BUSINESS_UNIT_LEVEL_1_NODE_DS
+  key_columns:
+  - BUSINESS_UNIT_LEVEL_1_NODE_CD
+- unique_name: LOB Group
+  label: LOB Group
+  dataset: TDIM_BUSINESS_UNIT
+  name_column: BUSINESS_UNIT_LEVEL_2_NODE_DS
+  key_columns:
+  - BUSINESS_UNIT_LEVEL_2_NODE_CD
+- unique_name: Line of Business
+  label: Line of Business
+  dataset: TDIM_BUSINESS_UNIT
+  name_column: BUSINESS_UNIT_LEVEL_3_NODE_DS
+  key_columns:
+  - DIM_BUSINESS_UNIT_ID
+  is_unique_key: true

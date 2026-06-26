@@ -1,0 +1,9 @@
+unique_name: global_commercial_kpi_catalog
+object_type: catalog
+label: Global Commercial KPI
+version: 1.7
+description: 'Global Commercial insurance KPI catalog: one monthly-snapshot KPI fact surrounded by eight
+  conformed dimensions, with governed premium, loss, expense and ratio definitions held once in the semantic
+  layer.'
+aggressive_agg_promotion: false
+build_speculative_aggs: false
