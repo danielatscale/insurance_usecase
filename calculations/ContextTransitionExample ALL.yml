@@ -1,0 +1,8 @@
+unique_name: ContextTransitionExample ALL
+object_type: metric_calc
+label: ContextTransitionExample ALL
+description: ContextTransitionExample ALL
+expression: >-
+  ALLMEMBER(([Fiscal Date Dimension].[Fiscal Date Hierarchy].CurrentMember,
+  [Measures].[Underwriting Expense]))
+format: general number
