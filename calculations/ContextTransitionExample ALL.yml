@@ -5,4 +5,4 @@ description: ContextTransitionExample ALL
 expression: >-
   ALLMEMBER(([Fiscal Date Dimension].[Fiscal Date Hierarchy].CurrentMember,
   [Measures].[Underwriting Expense]))
-format: general number
+format: $#,##0
