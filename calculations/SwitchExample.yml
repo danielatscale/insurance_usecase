@@ -1,0 +1,9 @@
+unique_name: SwitchExample
+object_type: metric_calc
+label: SwitchExample
+expression: |-
+  CASE 
+      WHEN [Measures].[Incurred Loss] >= 10000 then 'High Loss'
+      WHEN [Measures].[Incurred Loss] >= 100 then 'Medium Loss'
+      ELSE 'Low Loss'
+  End

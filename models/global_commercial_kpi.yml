@@ -56,6 +56,14 @@ metrics:
   - unique_name: Premium Growth Rate
     folder: Premium Metrics
   - unique_name: ContextTransitionExample ALL
+  - unique_name: SwitchExample
+perspectives:
+  - unique_name: insurance_usecase_noclient
+    dimensions:
+      - name: Client Dimension
+        hierarchies:
+          - name: Client Hierarchy
+            level: Client
 relationships:
   - unique_name: TFACT_KPI_Date_Dimension_Snapshot
     from:
@@ -141,10 +149,3 @@ relationships:
       dimension: Claim Dimension
       level: Claim
 visible: true
-perspectives:
-  - unique_name: insurance_usecase_noclient
-    dimensions:
-      - hierarchies:
-          - level: Client
-            name: Client Hierarchy
-        name: Client Dimension
