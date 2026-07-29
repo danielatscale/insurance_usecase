@@ -1,0 +1,9 @@
+unique_name: RankExample
+object_type: metric_calc
+label: RankExample
+expression: |-
+  Rank(
+  [Client Dimension].[Client Region].CurrentMember,
+  [Client Dimension].[Client Region].[Client Region].members, 
+  [Measures].[Net Written Premium]
+  )

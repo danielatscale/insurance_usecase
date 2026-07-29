@@ -57,6 +57,7 @@ metrics:
     folder: Premium Metrics
   - unique_name: ContextTransitionExample ALL
   - unique_name: SwitchExample
+  - unique_name: RankExample
 perspectives:
   - unique_name: insurance_usecase_noclient
     dimensions:
