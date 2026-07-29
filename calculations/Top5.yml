@@ -1,0 +1,4 @@
+unique_name: Top5
+object_type: metric_calc
+label: Top5
+expression: iif([Measures].[RankExample] <= 5,[Measures].[Net Written Premium],null)
