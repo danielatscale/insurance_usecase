@@ -1,0 +1,8 @@
+unique_name: New Calculation
+object_type: metric_calc
+label: Common Date same axis
+expression: >-
+  ([Measures].[Gross Written Premium], 
+
+  [Accident Date Dimension].[Accident Date Hierarchy].[Accident Day].[Fiscal
+  Date Dimension].[Fiscal Date Hierarchy].[Fiscal Day].CurrentMember)

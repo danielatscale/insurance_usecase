@@ -60,6 +60,7 @@ metrics:
   - unique_name: RankExample
   - unique_name: Top5
   - unique_name: Common Date
+  - unique_name: New Calculation
 perspectives:
   - unique_name: insurance_usecase_noclient
     dimensions:
