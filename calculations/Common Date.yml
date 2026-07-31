@@ -1,0 +1,8 @@
+unique_name: Common Date
+object_type: metric_calc
+label: Common Date
+expression: >-
+  iif([Fiscal Date Dimension].[Fiscal Date Hierarchy].currentmember = [Accident
+  Date Dimension].[Accident Date Hierarchy].CurrentMember, [Measures].[Gross
+  Written Premium], null)
+format: $#,##0.00

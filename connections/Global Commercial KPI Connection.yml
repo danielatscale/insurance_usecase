@@ -1,6 +1,6 @@
 unique_name: Global Commercial KPI Connection
 label: Global Commercial KPI Connection
 object_type: connection
-as_connection: Snowflake
+as_connection: SnowflakePartner
 database: SE_DEMO_LIBRARY
 schema: AIG_POT

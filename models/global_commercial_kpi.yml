@@ -59,6 +59,7 @@ metrics:
   - unique_name: SwitchExample
   - unique_name: RankExample
   - unique_name: Top5
+  - unique_name: Common Date
 perspectives:
   - unique_name: insurance_usecase_noclient
     dimensions:
